@@ -1,0 +1,22 @@
+{
+  "eligible": 306,
+  "by_copy": {
+    "A": {"matched": 229, "ambiguous": 1, "unlocated": 76, "full_wording": 217, "questions": 40, "identified": 23},
+    "B": {"matched": 157, "ambiguous": 30, "unlocated": 119, "full_wording": 135, "questions": 29, "identified": 23},
+    "C": {"matched": 242, "ambiguous": 1, "unlocated": 63, "full_wording": 229, "questions": 44, "identified": 33}
+  },
+  "any_copy": {
+    "matched": 242, "ambiguous": 1, "unlocated": 63, "full_wording": 229,
+    "interpretive_comment": 237, "comparison_across_days": 121
+  },
+  "condensed": {
+    "eligible": 134, "matched": 129, "ambiguous": 1, "unlocated": 4,
+    "full_wording_in_C_against_report": 120,
+    "interpretation_without_context_detail": 11,
+    "details": {
+      "wording":       {"preserved": 129, "less_specific": 0,  "changed": 0, "uncertain": 0, "unlocated": 0},
+      "circumstance":  {"preserved": 70,  "less_specific": 26, "changed": 0, "uncertain": 2, "unlocated": 8},
+      "question":      {"preserved": 6,   "less_specific": 4,  "changed": 0, "uncertain": 1, "unlocated": 3}
+    }
+  }
+}
